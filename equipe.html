@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Manual da equipe | Auditoria IA de Atendimento</title>
+<meta name="description" content="Como configurar clientes, conectar números, convidar pessoas e revisar a IA na Auditoria IA de Atendimento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<div class="topo"><div>
+  <span class="selo">V4</span>
+  <span><strong>Manual da equipe</strong><small>Auditoria IA de Atendimento</small></span>
+  <a class="abrir" href="https://chat-sla-compass.lovable.app">Abrir a plataforma</a>
+</div></div>
+
+<div class="corpo">
+<nav class="indice" aria-label="Índice">
+  <p>Neste manual</p>
+  <ol>
+    <li><a href="#comecar">Antes de começar</a></li>
+    <li><a href="#papeis">Quem pode o quê</a></li>
+    <li><a href="#cliente-novo">Colocar um cliente no ar</a></li>
+    <li><a href="#configuracao">Configuração &amp; CRM</a></li>
+    <li><a href="#numeros">Números</a></li>
+    <li><a href="#visitantes">Visitantes</a></li>
+    <li><a href="#equipe">Equipe</a></li>
+    <li><a href="#alertas">Alertas</a></li>
+    <li><a href="#auditoria">Auditoria IA</a></li>
+    <li><a href="#problemas">Resolver problemas</a></li>
+  </ol>
+</nav>
+
+<main id="conteudo">
+<header>
+  <h1>Como configurar e cuidar dos clientes</h1>
+  <p class="abertura">Para quem administra a plataforma na agência: cadastrar clientes, conectar os números de WhatsApp, dar acesso às pessoas e conferir o que a IA decide.</p>
+</header>
+
+<section id="comecar">
+  <h2>Antes de começar</h2>
+  <p>O Painel e as Conversas funcionam igual para a equipe e para o cliente, e estão no <a href="index.html">manual do cliente</a>. Aqui está o que só a equipe vê: <strong>Auditoria IA</strong> e <strong>Administração</strong>.</p>
+  <figure><a href="img/menu-agencia.webp"><img src="img/menu-agencia.webp" width="1920" height="110" loading="lazy" alt="Menu do topo da equipe, com Painel, Conversas, Auditoria IA, Administração e o seletor de cliente."></a><figcaption>Quase tudo vale para o cliente escolhido no topo. Confira o nome antes de mudar algo.</figcaption></figure>
+  <p>Na Administração, o botão <strong>Cliente</strong> abre as configurações de uma empresa, e o botão <strong>Agência</strong>, as pessoas e a lista de clientes. Em cada aba, <strong>Sobre esta aba</strong> traz um resumo. As imagens usam informações inventadas.</p>
+</section>
+
+<section id="papeis">
+  <h2>Quem pode o quê</h2>
+  <div class="rolar"><table>
+    <thead><tr><th scope="col">Papel</th><th scope="col">O que faz</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">ADM Master</th><td>Dono da agência. Convida pessoas, define papéis e administra todos os clientes. Há um por agência.</td></tr>
+      <tr><th scope="row">ADM Essencial</th><td>Administra todos os clientes da agência. No modo restrito, só os clientes liberados.</td></tr>
+      <tr><th scope="row">Colaborador</th><td>Edita os clientes liberados, menos o que for bloqueado para ele.</td></tr>
+      <tr><th scope="row">Visualizador</th><td>Só vê os clientes liberados.</td></tr>
+      <tr><th scope="row">Visitante</th><td>Pessoa da empresa atendida. Só lê o Painel e as Conversas da própria empresa. Em algumas telas aparece como “Gestor do Cliente”.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Se uma aba deste manual não aparece para você, o seu papel não tem acesso a ela.</p>
+</section>
+
+<section id="cliente-novo">
+  <h2>Colocar um cliente no ar</h2>
+  <ol class="passos">
+    <li>Em <strong>Administração › Agência › Clientes da agência</strong>, clique em <strong>Novo cliente</strong>.</li>
+    <li>Preencha os dados, o horário de atendimento e a meta de resposta em <a href="#configuracao">Configuração &amp; CRM</a>.</li>
+    <li>Conecte o WhatsApp de cada vendedor em <a href="#numeros">Números</a>.</li>
+    <li>Mande uma mensagem de teste para um dos números e veja se ela aparece em <strong>Conversas</strong>.</li>
+    <li>Convide as pessoas da empresa em <a href="#visitantes">Visitantes</a> e envie a elas o <a href="index.html">manual do cliente</a>.</li>
+  </ol>
+  <figure><a href="img/admin-clientes.webp"><img src="img/admin-clientes.webp" width="1920" height="960" loading="lazy" alt="Aba Clientes da agência com a lista de clientes e o botão Novo cliente."></a></figure>
+</section>
+
+<section id="configuracao">
+  <h2>Configuração &amp; CRM</h2>
+  <p>São quatro passos na lateral. O sinal verde indica que o passo está salvo; o triângulo, que falta algo obrigatório.</p>
+  <h3>1. Dados &amp; ICP</h3>
+  <figure><a href="img/admin-config.webp"><img src="img/admin-config.webp" width="1920" height="1350" loading="lazy" alt="Passo Dados e ICP com nome, fuso horário, SLA de primeiro atendimento, perfil de cliente ideal e a chave Ativo."></a></figure>
+  <dl>
+    <div><dt>Fuso horário</dt><dd>Define a hora usada nos prazos e relatórios.</dd></div>
+    <div><dt>SLA 1º atendimento</dt><dd>Meta, em minutos, para a primeira resposta. Passou disso no expediente, abre o alerta “SLA estourado”.</dd></div>
+    <div><dt>Perfil de cliente ideal (ICP)</dt><dd>Descreva quem a empresa quer atender: segmento, porte, necessidade. A IA usa este texto para dizer se o lead tem o perfil. Sem ele, o indicador fica vazio.</dd></div>
+    <div><dt>Ativo</dt><dd>Desligado, o cliente sai da operação diária e deixa de ter novas coletas.</dd></div>
+  </dl>
+
+  <h3>2. Horário &amp; SLA</h3>
+  <p>Marque os dias e as horas de atendimento. Fora deles, o tempo de resposta não corre. A <strong>tolerância</strong> dá minutos a mais na abertura para responder quem escreveu com a empresa fechada.</p>
+  <figure><a href="img/admin-horario.webp"><img src="img/admin-horario.webp" width="1920" height="1500" loading="lazy" alt="Passo Horário e SLA com os dias da semana, abertura, fechamento e tolerância de início de expediente."></a></figure>
+
+  <h3>3. Ganho, Perda &amp; Orçamento</h3>
+  <p>Ensina a IA a reconhecer uma venda ganha ou perdida neste cliente. Use frases que só aparecem nesse momento, como “pagamento confirmado”. Frases genéricas, como “ok”, geram erro. Depois de salvar, as conversas são reavaliadas aos poucos.</p>
+  <figure><a href="img/admin-ganho.webp"><img src="img/admin-ganho.webp" width="1920" height="1650" loading="lazy" alt="Passo Ganho, Perda e Orçamento com frases-gatilho e descrição de cada regra."></a><figcaption>As frases de orçamento ainda não são usadas pela IA. O orçamento é identificado pela própria conversa.</figcaption></figure>
+
+  <h3>4. Multi-CRM &amp; Histórico</h3>
+  <p>Conecta o Kommo e define em que etapa o card entra em cada situação. Comece sempre em <strong>Modo Teste</strong>: a IA registra o que faria, sem mudar nada no Kommo. Passe para o <strong>Modo Real</strong> só depois de conferir os acertos em <a href="#auditoria">Auditoria IA</a>.</p>
+</section>
+
+<section id="numeros">
+  <h2>Números</h2>
+  <p>Cada número é o WhatsApp de um vendedor. Só há registro de conversa enquanto ele está conectado.</p>
+  <figure><a href="img/admin-numeros.webp"><img src="img/admin-numeros.webp" width="1920" height="1140" loading="lazy" alt="Aba Números com três vendedores: um conectado, um sem sinal e um desconectado."></a></figure>
+  <h3>Conectar</h3>
+  <ol class="passos">
+    <li>Clique em <strong>Novo número</strong> e informe o nome e o telefone do vendedor.</li>
+    <li>Escolha como conectar: <strong>Conectar aqui</strong>, com o celular do vendedor por perto, ou <strong>Gerar link para o vendedor</strong>, para ele fazer sozinho pelo computador.</li>
+    <li>No celular, abra o WhatsApp em <strong>Aparelhos conectados › Conectar um aparelho</strong> e leia o QR code. Há 5 minutos para ler.</li>
+    <li>Sem câmera, use o <strong>código de pareamento</strong>: em “Conectar com número de telefone”, digite os 8 caracteres.</li>
+  </ol>
+  <div class="aviso"><p>O link aparece uma única vez e tem validade. Se perder, gere outro: o anterior deixa de valer. Ao conectar pelo vendedor, confirme antes que ele conhece o termo.</p></div>
+  <h3>O que cada situação quer dizer</h3>
+  <dl>
+    <div><dt>Conectado</dt><dd>Tudo certo.</dd></div>
+    <div><dt>Sem sinal</dt><dd>Aparece conectado, mas não recebe nada há mais de 6 horas. Pode ser só falta de movimento. Clique em <strong>Conferir</strong> ou mande uma mensagem de teste.</dd></div>
+    <div><dt>Desconectado</dt><dd>Nada é registrado. Clique em <strong>Reconectar</strong> ou envie um novo link.</dd></div>
+  </dl>
+  <h3>Os outros botões</h3>
+  <dl>
+    <div><dt>Sincronizar mensagens</dt><dd>Busca mensagens que possam ter ficado de fora.</dd></div>
+    <div><dt>Relógio</dt><dd>Histórico de conexões e quedas do número.</dd></div>
+    <div><dt>Desconectar</dt><dd>Encerra a conexão. O registro para na hora.</dd></div>
+    <div><dt>Lápis</dt><dd>Edita o nome e o telefone. É também onde fica <strong>Arquivar número</strong>, para quem saiu do time. O histórico dele continua no Painel.</dd></div>
+  </dl>
+</section>
+
+<section id="visitantes">
+  <h2>Visitantes</h2>
+  <p>São as pessoas da empresa atendida.</p>
+  <figure><a href="img/admin-visitantes.webp"><img src="img/admin-visitantes.webp" width="1920" height="1050" loading="lazy" alt="Aba Visitantes com uma pessoa ativa, uma pendente e o botão Convidar Visitante."></a></figure>
+  <ol class="passos">
+    <li>Confira o cliente no topo da tela. O convite vale para ele.</li>
+    <li>Clique em <strong>Convidar Visitante</strong>, informe o e-mail e clique em <strong>Convidar</strong>.</li>
+    <li>A pessoa recebe um e-mail para criar a senha. Até ela entrar, aparece como <strong>Pendente</strong>. Se o e-mail se perder, use <strong>Reenviar</strong>.</li>
+  </ol>
+  <figure class="pequena"><a href="img/admin-convidar-visitante.webp"><img src="img/admin-convidar-visitante.webp" width="672" height="471" loading="lazy" alt="Janela de convite com os campos E-mail e Nome."></a></figure>
+  <div class="aviso"><p><strong>A pessoa usou “Criar conta” e não consegue entrar?</strong> O cadastro sozinho não libera o acesso. Convide aqui o mesmo e-mail que ela usou.</p></div>
+  <p><strong>Tirar</strong> encerra o acesso da pessoa a este cliente.</p>
+</section>
+
+<section id="equipe">
+  <h2>Equipe</h2>
+  <p>Em <strong>Administração › Agência › Equipe</strong> ficam as pessoas da agência.</p>
+  <figure><a href="img/admin-equipe.webp"><img src="img/admin-equipe.webp" width="1920" height="1140" loading="lazy" alt="Aba Equipe com pessoas, papel, status, clientes liberados e ações."></a></figure>
+  <dl>
+    <div><dt>Convidar</dt><dd>Informe o e-mail e escolha o papel. Quem não tem e-mail @v4company.com só entra como Visualizador, exceto em agências de fora da V4.</dd></div>
+    <div><dt>Clientes</dt><dd>Define o que Colaborador e Visualizador enxergam. Sem nenhum cliente marcado, a pessoa entra e não vê nada.</dd></div>
+    <div><dt>Mudar papel</dt><dd>Troca o nível de acesso.</dd></div>
+    <div><dt>Alertas</dt><dd>Escolhe quais avisos a pessoa recebe.</dd></div>
+    <div><dt>Remover ou Desligar</dt><dd>Tira o acesso. O histórico é mantido.</dd></div>
+  </dl>
+  <figure class="meia"><a href="img/admin-convidar-equipe.webp"><img src="img/admin-convidar-equipe.webp" width="1008" height="549" loading="lazy" alt="Janela Convidar para a agência com E-mail, Nome e Papel."></a></figure>
+  <p>As outras abas da Agência são de uso eventual: <strong>Times</strong> agrupa pessoas e clientes, <strong>Convites entre agências</strong> libera um cliente para outra agência e <strong>Transferências e saída do ADM Master</strong> muda o cliente de agência ou passa a agência para outra pessoa.</p>
+</section>
+
+<section id="alertas">
+  <h2>Alertas</h2>
+  <p>Mostra o que está em aberto no cliente e o que foi resolvido nos últimos 30 dias. Os mesmos avisos aparecem no sino do topo.</p>
+  <figure><a href="img/admin-alertas.webp"><img src="img/admin-alertas.webp" width="1920" height="1140" loading="lazy" alt="Aba Alertas com um número desconectado e um SLA estourado em aberto."></a></figure>
+  <ul>
+    <li>Use o botão de cada alerta para ir direto ao problema, como <strong>Ver números</strong>.</li>
+    <li><strong>Ignorar</strong> esconde o aviso só para você. O problema continua aberto.</li>
+    <li>Em <strong>Quem recebe</strong>, desligue os tipos de aviso que não interessam a cada pessoa.</li>
+  </ul>
+  <p>Os alertas não são enviados por e-mail. Vale abrir a plataforma todo dia para ver se algum número caiu.</p>
+</section>
+
+<section id="auditoria">
+  <h2>Auditoria IA</h2>
+  <p>Aqui você confere o que a IA decidiu no CRM. Sua revisão ensina e mede a IA; ela não altera nada no Kommo.</p>
+  <figure><a href="img/auditoria-ia.webp"><img src="img/auditoria-ia.webp" width="1920" height="1200" loading="lazy" alt="Tela Auditoria IA com o acerto de cada regra e a lista de decisões para revisar."></a></figure>
+  <ol class="passos">
+    <li>Clique em <strong>Revisar em sequência</strong>.</li>
+    <li>Leia a conversa e marque se a IA acertou. Se errou, diga o que seria o certo e por quê.</li>
+    <li>Repita até a regra completar 20 revisões. Não precisa revisar o resto.</li>
+  </ol>
+  <p>Com 20 revisões e pelo menos 90% de acerto, a regra aparece como <strong>Pronta para o Modo Real</strong>. Abaixo disso, desligue a regra antes de ativar o Modo Real. O número vermelho no menu mostra quantas revisões ainda faltam.</p>
+</section>
+
+<section id="problemas">
+  <h2>Resolver problemas</h2>
+  <details><summary>As conversas de um vendedor pararam de aparecer</summary><p>Abra Números. Se estiver Desconectado, reconecte. Se estiver Sem sinal, clique em Conferir e mande uma mensagem de teste. Depois, use Sincronizar mensagens.</p></details>
+  <details><summary>O SLA parece errado</summary><p>Confira o horário de atendimento, o fuso e a tolerância em Configuração &amp; CRM. Mensagem recebida fora do expediente só começa a contar na abertura.</p></details>
+  <details><summary>A IA marca ganho ou perda onde não houve</summary><p>Revise as frases do passo 3. Uma frase muito comum costuma ser a causa.</p></details>
+  <details><summary>A pessoa convidada não recebeu o e-mail</summary><p>Peça para olhar o lixo eletrônico e clique em Reenviar. Ela também pode usar Esqueci minha senha na tela de entrada.</p></details>
+  <details><summary>Um colaborador não vê o cliente</summary><p>Em Equipe, clique em Clientes na linha dele e marque o cliente.</p></details>
+  <footer>Auditoria IA de Atendimento · V4 Peretto&amp;Co · Manual atualizado em dezembro de 2026</footer>
+</section>
+</main>
+</div>
+<script src="indice.js"></script>
+</body>
+</html>
